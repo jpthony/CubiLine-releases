@@ -1,5 +1,7 @@
 # CubiLine
 
+<p align="center"><img src="docs/cubi.png" width="230" alt="Cubi, le cube compagnon bleu, avec le badge Écran 1 et une bulle : « 3 h 12 actives aujourd'hui. En ce moment : Visual Studio Code »"></p>
+
 Feuille de temps automatique pour Windows : CubiLine relève la fenêtre active, trace ta journée sur une frise et la découpe en tâches avec l'IA. Avec Cubi, un cube compagnon qui se transforme en bille.
 
 ## Télécharger
@@ -7,6 +9,20 @@ Feuille de temps automatique pour Windows : CubiLine relève la fenêtre active,
 👉 **[Dernière version](https://github.com/jpthony/CubiLine-releases/releases/latest)** : télécharge `CubiLine-Setup-x.y.z.exe` et lance-le.
 
 L'application n'est pas signée : si Windows affiche « Windows a protégé votre ordinateur », clique sur **Informations complémentaires** puis **Exécuter quand même**.
+
+## Aperçu
+
+**La journée sur une frise**, écran par écran, avec le temps passé par application.
+
+![Frise de la journée : 7 h 43 actives de 08:32 à 17:38, réparties sur l'écran 1 et l'écran 2, avec les totaux par application](docs/journee.png)
+
+**Les tâches du jour**, proposées par l'IA à partir de ta journée, modifiables à la main.
+
+![Tableau des tâches du jour avec projet, horaires, minutes et détail, total 7 h 43](docs/taches.png)
+
+**Le rapport** sur la semaine ou le mois, par projet, exportable en CSV ou en PDF.
+
+![Rapport de novembre : 177 h 48 sur 21 jours, réparties par projet avec leur part](docs/rapport.png)
 
 ## Mises à jour
 
@@ -16,4 +32,4 @@ Ce dépôt ne contient que les versions publiées, pas le code source.
 
 ---
 
-Conçu et développé par **JiPé** · © 2026 JiPé · [☕ Buy Me a Coffee](https://buymeacoffee.com/jpthony)
+<p align="center">Conçu et développé par <b>JiPé</b> · © 2026 JiPé<br><br><a href="https://buymeacoffee.com/jpthony"><img src="docs/bmc-button.png" alt="Buy Me a Coffee" height="40"></a></p>
