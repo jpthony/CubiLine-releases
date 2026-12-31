@@ -24,6 +24,15 @@ L'application n'est pas signée : si Windows affiche « Windows a protégé votr
 
 ![Rapport de novembre : 177 h 48 sur 21 jours, réparties par projet avec leur part](docs/rapport.png)
 
+## Brancher une IA (facultatif)
+
+L'IA sert à découper la journée en tâches et à répondre aux questions posées à Cubi. Sans elle, tout le reste fonctionne. Au choix, dans **Réglages → IA & projets** :
+
+- **Claude Code** (par défaut, avec un compte Claude) : s'il n'est pas installé ou pas connecté, CubiLine le détecte et te propose de lancer l'installateur officiel puis la connexion, sans droits administrateur.
+- **Une API compatible OpenAI** : Ollama ou LM Studio en local, OpenAI, Mistral…
+
+Pour l'analyse, les noms des applications et les titres des fenêtres de la journée sont envoyés à l'IA choisie. Avec un modèle local, rien ne sort du PC.
+
 ## Mises à jour
 
 CubiLine vérifie toute seule les nouvelles versions publiées ici (au démarrage puis toutes les 6 heures), les télécharge et propose de redémarrer pour les installer. Vérification manuelle : clic droit sur l'icône CubiLine de la zone de notification, puis **Vérifier les mises à jour**.
