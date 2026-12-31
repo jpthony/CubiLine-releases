@@ -31,6 +31,8 @@ L'IA sert à découper la journée en tâches et à répondre aux questions pos�
 - **Claude Code** (par défaut, avec un compte Claude) : s'il n'est pas installé ou pas connecté, CubiLine le détecte et te propose de lancer l'installateur officiel puis la connexion, sans droits administrateur.
 - **Une API compatible OpenAI** : Ollama ou LM Studio en local, OpenAI, Mistral…
 
+![Réglages, onglet IA & projets : « Claude Code n'est pas installé » et le bouton Installer Claude Code](docs/reglages-ia.png)
+
 Pour l'analyse, les noms des applications et les titres des fenêtres de la journée sont envoyés à l'IA choisie. Avec un modèle local, rien ne sort du PC.
 
 ## Mises à jour
